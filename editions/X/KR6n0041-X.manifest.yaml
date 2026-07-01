@@ -1,0 +1,122 @@
+canonical_identifier: bkk:krp/KR6n0041/X/v1
+canonical_location: https://kanripo.org/bkk/KR6n0041/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 成唯識論學記
+  identifiers:
+    krp: KR6n0041
+    cbeta: X50n0818
+    cbeta_old_id: X50n0818
+    authorityid: CA0000465
+    json_key: X0818
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X50/X50n0818.xml
+    old_id: X50n0818
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0041_000-X.yaml, hash: 'sha256:3410616f1d7c16971f0bb8cdb00476278633d8e28e9a87d62882e9cbc09d5227'}
+  - {seq: 2, filename: KR6n0041_002-X.yaml, hash: 'sha256:f3bbe2a83ee056f0ae8946e13ffea1f896c896e24c0f59d70983233ee3b0803d'}
+  - {seq: 3, filename: KR6n0041_003-X.yaml, hash: 'sha256:29d5a6ceeb6a0cc4b081807eb1bc183b48ef4626f7e575aba1abb47f1021ce18'}
+  - {seq: 2, filename: KR6n0041_002-X.yaml, hash: 'sha256:3e226f6add1715694d1299fb2265861e01fc36b48cbac8ae0514eab104daa92f'}
+  - {seq: 3, filename: KR6n0041_003-X.yaml, hash: 'sha256:391d566a3cdccf3de68a32fb7063f45c36ec17a949ccf4f96b610ff36cd4a0eb'}
+  - {seq: 4, filename: KR6n0041_004-X.yaml, hash: 'sha256:a62d725ad60583e732eee4bd1f7cfd5c7ecb7e0a63b3a0554594886703bd597e'}
+  - {seq: 5, filename: KR6n0041_005-X.yaml, hash: 'sha256:52dbc77c289e73b79be1848149b11d46b182382b9857467c0760c7d307056f26'}
+  - {seq: 6, filename: KR6n0041_006-X.yaml, hash: 'sha256:ba6ab909dc505ac6379ce90ccbf6d7553fda9f0726abf3d8a44d795a6f720cc2'}
+  - {seq: 7, filename: KR6n0041_007-X.yaml, hash: 'sha256:bb7a31e69b56b090392902d7c9b3219de609b59ec9b075b09fdd17c94c8fc0f3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0041_000-X.markers.yaml, hash: 'sha256:00418f34e94630b04752af32001afec3b50a4f028fc34d4ea1aa367eb03fb4a5'}
+  - {seq: 2, role: markers, filename: assets/KR6n0041_002-X.markers.yaml, hash: 'sha256:e41e243f82ff1b41cb645715e09ade7bbbfed2cbbb15f24d765e36e929f0ccf8'}
+  - {seq: 3, role: markers, filename: assets/KR6n0041_003-X.markers.yaml, hash: 'sha256:3af52b719ef1d4370134990c779c225b049a44fcb602854ae443f7107187503b'}
+  - {seq: 2, role: markers, filename: assets/KR6n0041_002-X.markers.yaml, hash: 'sha256:e41e243f82ff1b41cb645715e09ade7bbbfed2cbbb15f24d765e36e929f0ccf8'}
+  - {seq: 3, role: markers, filename: assets/KR6n0041_003-X.markers.yaml, hash: 'sha256:3af52b719ef1d4370134990c779c225b049a44fcb602854ae443f7107187503b'}
+  - {seq: 4, role: markers, filename: assets/KR6n0041_004-X.markers.yaml, hash: 'sha256:56608225d29fd81d1bbe076e4f62c2226c8834e4d1bc0c4ab7887ed6a13c15ea'}
+  - {seq: 5, role: markers, filename: assets/KR6n0041_005-X.markers.yaml, hash: 'sha256:51fe8f1e08eb47e422de1748a609f601dc33f5e15a2727d58c172da3397f0fcb'}
+  - {seq: 6, role: markers, filename: assets/KR6n0041_006-X.markers.yaml, hash: 'sha256:e4060cfc25b4d27d469aeafe7243b02e7004a15b00424be1bb887b6184748334'}
+  - {seq: 7, role: markers, filename: assets/KR6n0041_007-X.markers.yaml, hash: 'sha256:a4b8c424bc85272eaec06702b47b25894bc38c968fb5599273ca4cdda2008eb0'}
+table_of_contents:
+- ref:
+    seq: 2
+    marker_id: KR6n0041_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 17750
+  label: 菩薩藏阿毗達摩古迹記卷第三本
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0041_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 21047
+  label: 菩薩藏阿毗達摩古迹記卷第三末
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0041_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 15314
+  label: 菩薩藏阿毗達摩古迹卷第四本
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0041_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 15108
+  label: 成唯識論學記自三半至四終
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0041_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 16710
+  label: 成唯識論學記自第五初至第六半
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0041_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 16255
+  label: 成唯識論學記自第六半至第七
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0041_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 16337
+  label: 菩薩藏阿毗達摩古跡記
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0041_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 16194
+  label: 成唯識論學記
+  type: juan
+  level: 1
+hash: sha256:a656d5fe68af48790162ee8143e440fd9d3dd67eaeef13b61b214b4c52a4935c
